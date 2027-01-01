@@ -1,0 +1,11 @@
+*.class
+*.war
+*.ear
+build/
+target/
+.classpath
+.project
+.settings/
+*.jar
+!src/main/webapp/WEB-INF/lib/*.jar
+!gadget_shop/WEB-INF/lib/*.jar
