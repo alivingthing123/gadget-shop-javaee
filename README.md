@@ -12,10 +12,11 @@ A full-stack Java EE (JSP, Servlets, JSTL, JDBC) e-commerce web application back
 - **Presentation Slides:** [gadget_shop_HT.pptx](gadget_shop_HT.pptx)
 
 ![Home](docs/screenshots/home.png)
+![Product View](docs/screenshots/productview.png)
 ![Cart](docs/screenshots/productmanagement.png)
 ![Admin Dashboard](docs/screenshots/admin-dashboard.png)
 ![ER Diagram](docs/screenshots/er-diagram.png)
-![Product View](docs/screenshots/productview.png)
+
 
 ## Tech Stack
 - **Backend:** Java EE (Servlets, JSP, JSTL, JDBC)
